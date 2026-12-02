@@ -5,8 +5,8 @@ export const NAVIGATION_ITEMS: NavigationItem[] = [
     label: "Our Story",
     href: "#farms",
     children: [
-      { label: "Our Mission", href: "#farms" },
-      { label: "Our Farms", href: "#farms" },
+      { label: "Our Mission", href: "/our-mission" },
+      { label: "Our Farms", href: "/our-farms" },
     ],
   },
   {
@@ -29,8 +29,8 @@ export const NAVIGATION_ITEMS: NavigationItem[] = [
     label: "Our Products",
     href: "#market",
     children: [
-      { label: "Fresh Produce", href: "#market" },
-      { label: "Traditional Foods", href: "#market" },
+      { label: "Fresh Produce", href: "https://market.kemfresh.com/" },
+      { label: "Traditional Foods", href: "https://market.kemfresh.com/" },
     ],
   },
   {

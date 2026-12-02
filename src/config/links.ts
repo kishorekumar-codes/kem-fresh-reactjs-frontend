@@ -4,7 +4,7 @@ export const LINKS = {
   journey: "#categories",
   farms: "#farms",
   journal: "#stories",
-  home: "#top",
+  home: "/",
 } as const;
 
 export const MARKET_URL_LABEL = "market.kemfresh.com";

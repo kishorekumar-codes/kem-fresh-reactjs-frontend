@@ -1,6 +1,5 @@
 
-import { ArrowRight, MapPin, Leaf } from "lucide-react";
-import { Link } from "react-router-dom";
+import { ArrowRight, MapPin } from "lucide-react";
 import farmTiruvannamalai from "../assets/images/farm-tiruvannamalai.jpg";
 import farmKolliHills from "../assets/images/farm-kolli-hills.jpg";
 import farmIntro from "../assets/images/farm-intro.jpg";
